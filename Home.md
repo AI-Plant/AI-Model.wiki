@@ -1,7 +1,11 @@
-
+### Architacture
+<img width="676" height="778" alt="smplant drawio" src="https://github.com/user-attachments/assets/80405147-38f8-43f5-97d3-7e630092cd38" />
 
 ### CI/CD
 <img width="1333" height="577" alt="image" src="https://github.com/user-attachments/assets/efdcce01-0580-410e-b2a6-0fa89c4d22a3" />
+
+### build
+<img width="1111" height="827" alt="image" src="https://github.com/user-attachments/assets/7fe3aba4-d607-4058-9d8f-e87f280b7613" />
 
 
 ### Nginx test

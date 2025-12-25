@@ -1,5 +1,5 @@
 ### Architacture
-<img width="965" height="778" alt="ai_plant drawio" src="https://github.com/user-attachments/assets/30872245-d591-4bac-969a-c88cd7a55a77" />
+<img width="1505" height="778" alt="ai-plant drawio" src="https://github.com/user-attachments/assets/f76896a5-0b7e-480a-a387-20480deb9170" />
 
 ### CI/CD
 <img width="1333" height="577" alt="image" src="https://github.com/user-attachments/assets/efdcce01-0580-410e-b2a6-0fa89c4d22a3" />
